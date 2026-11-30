@@ -60,7 +60,7 @@ You can customize every aspect of the chart. Want a gradient fill for your line 
 
 ### 🔗 Ready to visualize your data?
 
-[![Get Library](https://img.shields.io/badge/📈_GET_LIBRARY-FF0099?style=for-the-badge&logoColor=white)](https://share.google/o0T4MoiH176kuxuXe)
+[![Get Library](https://img.shields.io/badge/📈_GET_LIBRARY-FF0099?style=for-the-badge&logoColor=white)](https://share.google/Vr3F6kyp2MeZowJ7g)
 
 </div>
 
@@ -82,7 +82,7 @@ Our library uses a technique called **"Dirty Rectangle" rendering**. When you ho
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-493240?style=for-the-badge&logoColor=white)](https://share.google/o0T4MoiH176kuxuXe)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-493240?style=for-the-badge&logoColor=white)](https://share.google/Vr3F6kyp2MeZowJ7g)
 
 </div>
 
@@ -135,7 +135,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start building your visualizations today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00C9FF?style=for-the-badge&logoColor=white)](https://share.google/o0T4MoiH176kuxuXe)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00C9FF?style=for-the-badge&logoColor=white)](https://share.google/Vr3F6kyp2MeZowJ7g)
 
 <sub>Crafted with precision and ❤️ by the Canvas Chart Library community</sub>
 
